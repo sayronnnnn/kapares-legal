@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Notice — Kapares</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    background: #FFF9F3;
+    color: #1E2926;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #101715; color: #EEF3F1; }
+    a { color: #5CD6C2; }
+    blockquote { background: #182320; border-color: #5CD6C2; }
+    blockquote.draft { background: #2D1A16; border-color: #F47B5E; }
+    code { background: #182320; }
+    th, td { border-color: #2A3A36; }
+    th { background: #182320; }
+    hr { border-color: #2A3A36; }
+  }
+  main { max-width: 740px; margin: 0 auto; padding: 28px 20px 64px; }
+  nav { margin-bottom: 24px; font-size: 0.95rem; }
+  nav a { margin-right: 16px; font-weight: 600; text-decoration: none; }
+  a { color: #0D7A6B; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin-top: 0; }
+  h2 { font-size: 1.35rem; margin-top: 2rem; }
+  h3 { font-size: 1.1rem; margin-top: 1.4rem; }
+  ul { padding-left: 1.3rem; }
+  li { margin: 0.35rem 0; }
+  blockquote {
+    margin: 1rem 0;
+    padding: 12px 16px;
+    border-left: 4px solid #0D7A6B;
+    background: #F2F7F5;
+    border-radius: 8px;
+  }
+  blockquote.draft {
+    border-left-color: #D95338;
+    background: #FCECE8;
+  }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.9em;
+    background: #EFE9E1;
+    padding: 2px 5px;
+    border-radius: 4px;
+  }
+  .table-wrap { overflow-x: auto; margin: 1rem 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { border: 1px solid #DCD4C8; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #F5EFE7; }
+  hr { border: 0; border-top: 1px solid #DCD4C8; margin: 2rem 0; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="privacy.html">Privacy Notice</a><a href="terms.html">Terms of Service</a></nav>
+<blockquote class="draft"><strong>DRAFT — needs review by a Philippine lawyer/DPO before publication.</strong></blockquote>
+<blockquote>Written by the architect from what the app actually does on <code>main</code> (6639a40), including the owner decisions of 2026-12-20 (<code>docs/decisions.md</code>). Text in <code>[brackets]</code> is a placeholder or something to confirm. Notes for the owner are in blockquotes starting with "Owner note" and must be removed before publishing.</blockquote>
+<h1>Kapares Privacy Notice</h1>
+<p><strong>Version:</strong> [YYYY-MM-DD — must equal <code>CURRENT_CONSENT_VERSION</code> in the app on the day this is published]</p>
+<p><strong>Applies to:</strong> the Kapares mobile app (iOS and Android), including the closed beta.</p>
+<p>Kapares helps pet owners in the Philippines find nearby pets for playdates, match, and chat owner-to-owner. This notice explains, in plain language, what personal data we collect, why, who we share it with, how long we keep it, and what you can do about it. It follows the Data Privacy Act of 2012 (Republic Act No. 10173), its Implementing Rules and Regulations, and the issuances of the National Privacy Commission (NPC).</p>
+<hr>
+<h2>1. Who we are</h2>
+<p>Kapares is run by an individual developer in the Philippines.</p>
+<ul>
+<li><strong>Personal Information Controller:</strong> Cyron Digneneng, an individual developer (sole proprietor) operating Kapares ("Kapares", "we", "us")</li>
+<li><strong>Address:</strong> Arayat, Pampanga, Philippines</li>
+<li><strong>Data Protection Officer (DPO):</strong> Cyron Digneneng (the same person) — kapares.org@gmail.com</li>
+<li><strong>Safety inbox:</strong> safety@[domain]</li>
+</ul>
+<blockquote>Owner note: decided 2026-12-20. You are the controller and DPO for the closed beta. Name, address and contact email are filled in (2026-12-20). Before public launch, revisit registering a business, a formal DPO appointment, and NPC registration with counsel. The app's safety contact is kapares.org@gmail.com; a domain address can replace it later.</blockquote>
+<h2>2. The short version</h2>
+<ul>
+<li>You must be <strong>18 or older</strong> to use Kapares.</li>
+<li>We store your <strong>phone number</strong> (or the email Apple gives us) only to sign you in. Other owners never see it.</li>
+<li>Your <strong>pets' profiles and photos</strong> are visible to other signed-in Kapares users while "Show in Discover" is on.</li>
+<li>We use your <strong>approximate location, rounded to about 1 km</strong> before it's saved. Other owners only ever see "Within N km" (never less than 2 km). Your exact location is never stored or shown.</li>
+<li>Your <strong>display name</strong> is shown only to owners you match with.</li>
+<li><strong>Chat messages</strong> are stored on our servers, are visible only to the two matched owners, and may be reviewed by our team if reported. They are <strong>not end-to-end encrypted</strong>. After a match ends, its messages are deleted after <strong>180 days</strong> (longer only while a safety report is being handled).</li>
+<li>You can <strong>delete your location, block people, and delete your account</strong> yourself in the app.</li>
+<li>We don't sell your data, we don't show ads, and the app has no analytics or advertising trackers.</li>
+</ul>
+<h2>3. What we collect and why</h2>
+<h3>3.1 Account and sign-in</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>Mobile number (Philippine +63 numbers only), and the one-time code sent to it</td><td>To create your account and sign you in by SMS. The code is sent by our SMS provider, Twilio (see section 5)</td><td>Contract (providing the service you signed up for)</td></tr>
+<tr><td>If you use <strong>Sign in with Apple</strong> (iPhone only): an Apple user ID and the email Apple shares (this can be a private relay address). Apple may also share your name</td><td>To sign you in. If Apple shares your name, we only use it to pre-fill your display name, which you can change before saving</td><td>Contract</td></tr>
+<tr><td>Sign-in records kept by our hosting provider's authentication service (for example sign-in times and the IP address of the request) [to confirm what is kept and for how long]</td><td>To keep accounts secure and investigate abuse</td><td>Legitimate interest (security)</td></tr>
+</tbody></table></div>
+<p>We do not currently offer Google sign-in. If we add it, we will update this notice.</p>
+<h3>3.2 Your owner profile</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>Display name (1–40 characters)</td><td>Shown to owners you match with, in your chat, and in notifications about you</td><td>Contract</td></tr>
+<tr><td>Short bio (up to 300 characters, optional)</td><td>Your profile. It is currently <strong>not shown to other owners</strong>; our moderators can see it if you are reported</td><td>Contract</td></tr>
+<tr><td>Notification preferences (new matches, messages)</td><td>To respect your choices</td><td>Contract</td></tr>
+<tr><td>Consent record: the version of this notice and the Terms you accepted, and when</td><td>To prove your consent and ask again when these documents change</td><td>Legal obligation (accountability under RA 10173)</td></tr>
+</tbody></table></div>
+<h3>3.3 Your pets</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>Pet profile: name, species, breed or kind, sex, birth date or estimated age, size, energy level, neutered/spayed, vaccinated (your own statement; we don't verify it), temperament tags, bio, whether you allow playdates with other species, and whether the pet is shown in Discover</td><td>To show your pet to other owners and find compatible playmates</td><td>Contract</td></tr>
+<tr><td>Pet photos (up to 6 per pet)</td><td>To show your pet</td><td>Contract</td></tr>
+</tbody></table></div>
+<p><strong>Photos.</strong> Before a photo leaves your phone, the app resizes it and saves it as a new JPEG. This <strong>removes hidden photo data (EXIF), including GPS coordinates</strong>, so a photo taken at home doesn't reveal where you live. Photos are stored in private storage and shown only through links that expire after 1 hour. The app asks you not to include other people's faces, your house number, or contact details. The app reads only the photos you pick or take; it doesn't scan your gallery.</p>
+<h3>3.4 Location</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>Your approximate location, saved as a point on a grid of about <strong>1.1 km</strong> (0.01°), and when it was last updated</td><td>To show you pets nearby and show your pets to owners nearby</td><td>Consent (you tap "Share approximate location" and allow it in your phone's settings)</td></tr>
+</tbody></table></div>
+<p>How it works:</p>
+<ul>
+<li>The app asks for location only when you open Discover (or tap share in Settings → Location), after explaining why. It uses location <strong>only while you're using the app, never in the background</strong>. On Android the app asks for approximate location only.</li>
+<li>Your phone sends its position to our server, which <strong>rounds it to the grid before saving</strong>. Your exact position is never stored.</li>
+<li>Other owners <strong>never see your location</strong>. They see only a distance like "Within 3 km", rounded up to a whole kilometre and <strong>never less than 2 km</strong>.</li>
+<li>While you use Discover, the app refreshes your location at most about every 15 minutes.</li>
+<li>If your location hasn't been updated for <strong>30 days</strong>, your pets stop appearing in other owners' Discover. If it hasn't been updated for <strong>180 days</strong>, we delete it automatically; the app won't share it again until you choose to share from Discover.</li>
+<li><strong>Settings → Location → "Stop sharing and delete my location"</strong> deletes the saved point immediately. Your pets then stop appearing in Discover until you share again.</li>
+</ul>
+<h3>3.5 Swipes and matches</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>Each "like" or "pass" one of your pets gives another pet</td><td>To build your Discover deck and create matches</td><td>Contract</td></tr>
+<tr><td>Matches (two pets that liked each other), and unmatches</td><td>To let matched owners chat</td><td>Contract</td></tr>
+</tbody></table></div>
+<ul>
+<li>Nobody is told that your pet liked or passed on theirs. A like is revealed only when it becomes a mutual match. Passes are never revealed.</li>
+<li>Likes are permanent. A pass hides that pet from your deck for <strong>30 days</strong>; after that the pet can appear again. The pass record itself is kept until either pet or account is deleted.</li>
+<li>When either owner unmatches (or blocks), the conversation disappears for both. Its messages are kept on our servers for safety reviews for <strong>180 days</strong>, then deleted. A record that the two pets matched is kept so they can't match again (see section 7).</li>
+</ul>
+<h3>3.6 Chat</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>Messages you send (text only, up to 1,000 characters), when they were sent</td><td>To deliver your conversation</td><td>Contract</td></tr>
+<tr><td>How far you've read in each conversation</td><td>To show your own unread counts. <strong>The other owner is never told</strong> whether you've read their messages</td><td>Contract</td></tr>
+</tbody></table></div>
+<ul>
+<li>Only the two matched owners can read a conversation, and only while the match is active.</li>
+<li>Sent messages can't be unsent or edited.</li>
+<li>Messages are stored as plain text on our servers (encrypted at rest by our hosting provider), so our team can review them if they are reported. They are <strong>not end-to-end encrypted</strong>. Don't share passwords, ID numbers, or financial details in chat.</li>
+</ul>
+<h3>3.7 Push notifications</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>A push token for each phone where you allow notifications (up to 10 per account), and whether that phone is iOS or Android</td><td>To send you notifications about new matches and messages</td><td>Consent (you allow notifications in the app and in your phone's settings)</td></tr>
+</tbody></table></div>
+<p>Notifications contain <strong>names only, never message text</strong>: for example "Ana — New message about Mochi", or "It's a match! Mochi and Bantay both want to play." You can turn off new-match and message notifications in <strong>Settings → Notifications</strong>, or in your phone's settings.</p>
+<h3>3.8 Safety: blocks and reports</h3>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
+<tr><td>Blocks: who you blocked, the name of the pet you blocked them from, when, and from where (pet, match, or report)</td><td>To hide you and that owner from each other everywhere in the app</td><td>Contract; legitimate interest (user safety)</td></tr>
+<tr><td>Reports: who reported, what was reported (an owner, pet, photo, or message), the reason and optional details (up to 500 characters), whether you also blocked, and a <strong>copy of the reported content</strong></td><td>To review reports and protect the community, even if the content is later edited or deleted</td><td>Legitimate interest (user safety, preventing abuse, and establishing or defending legal claims)</td></tr>
+</tbody></table></div>
+<p>The copy of reported content contains only what the reporter could see: for an owner, their display name and bio; for a pet, its name, species, breed, bio, and a reference to its photos; for a photo, a reference to the file and the pet's name; for a message, the message and up to 5 earlier messages in that conversation, with the sender's display name. It never contains phone numbers, emails, or locations. The photo <strong>file</strong> itself is not copied: if its owner deletes it, it's gone.</p>
+<ul>
+<li><strong>The person you report is never told</strong> that a report exists or who made it.</li>
+<li><strong>Blocking is silent.</strong> The blocked owner is not told; to them it looks as if you unmatched or are no longer nearby.</li>
+<li>Our team is alerted to each new report through a private Discord channel. That alert contains only the report's reference number, the reason, the type of thing reported (for example "harassment", "message"), and the time. No names, phone numbers, or reported content.</li>
+<li>We review reports as soon as we can. We don't promise a fixed time.</li>
+</ul>
+<h3>3.9 Data kept only on your phone</h3>
+<p>The app stores a few settings on your phone: your sign-in session, which pet you're swiping as, your Discover filters, whether you've seen the notification prompt, when you last viewed new matches, and your consent choice before you finish signing in. These stay on your phone; uninstalling the app removes them.</p>
+<h3>3.10 Beta testing</h3>
+<p>If you join the closed beta through Apple TestFlight or Google Play testing, Apple or Google shares with us the email address (and, for TestFlight, the name) you were invited with, so we can manage the beta. Apple and Google handle their own data under their own privacy policies. [Remove this section after public launch, or keep if testing continues.]</p>
+<h3>3.11 When you email us</h3>
+<p>If you write to our safety or privacy address, we receive your email address, your message, and anything you attach. We use it only to answer you and handle your request (legitimate interest, or legal obligation for privacy requests). Emails to safety@[domain] are forwarded by Cloudflare to the inbox we read, which is a Gmail account (see section 5). We keep them as long as needed to handle the matter [owner/counsel: set a period, e.g. 1 year after it's closed].</p>
+<h3>3.12 What we don't collect</h3>
+<p>We don't collect your birth date, government IDs, payment details, contacts, microphone, or background location. We don't use advertising, analytics, or crash-reporting tools at this time. Kapares has no paid features and no ads today. If this changes, we'll update this notice first.</p>
+<h2>4. Who can see what</h2>
+<div class="table-wrap"><table><thead><tr><th>Information</th><th>Who can see it</th></tr></thead><tbody>
+<tr><td>Phone number, Apple email</td><td>Only you and our systems. Never other owners</td></tr>
+<tr><td>Display name</td><td>Owners you're matched with (match list, chat, notifications). An owner who blocked you sees it in their own blocked list. Moderators, if you're reported</td></tr>
+<tr><td>Owner bio</td><td>You. Moderators, if you're reported</td></tr>
+<tr><td>Pet profile and photos</td><td>Other signed-in Kapares users while "Show in Discover" is on (the app shows them to owners nearby). Owners already matched with that pet, even if you later hide it. Nobody else when hidden. Never anyone who blocked you or whom you blocked</td></tr>
+<tr><td>Location</td><td>Nobody. Others see only "Within N km" (minimum 2 km)</td></tr>
+<tr><td>Likes and passes</td><td>Only you. A like is revealed only through a mutual match</td></tr>
+<tr><td>Messages</td><td>You and the owner you're matched with, while the match is active. Moderators, if reported</td></tr>
+<tr><td>Read status</td><td>Only you</td></tr>
+<tr><td>Blocks</td><td>Only the person who blocked</td></tr>
+<tr><td>Reports</td><td>Only our moderators</td></tr>
+</tbody></table></div>
+<h2>5. Who we share data with</h2>
+<p>We don't sell personal data. We share it only with service providers that run Kapares for us (they process it on our instructions), or when the law requires.</p>
+<div class="table-wrap"><table><thead><tr><th>Provider</th><th>What they do</th><th>Data involved</th><th>Where</th></tr></thead><tbody>
+<tr><td><strong>Supabase</strong> (database, sign-in, file storage, realtime chat, server functions)</td><td>Hosts all Kapares data</td><td>Everything described in section 3</td><td>[Region to confirm, e.g. Singapore]; Supabase Inc. is in the United States</td></tr>
+<tr><td><strong>Twilio</strong> (Twilio Verify, through Supabase's sign-in service)</td><td>Sends your sign-in code by SMS and checks it</td><td>Your phone number and the code</td><td>United States</td></tr>
+<tr><td><strong>Apple</strong> (Sign in with Apple, iPhone only)</td><td>Signs you in</td><td>Apple user ID, email, name if you share it</td><td>United States</td></tr>
+<tr><td><strong>Expo</strong> (push notification service)</td><td>Passes notifications to Apple and Google</td><td>Push token, notification title and text (names only), match reference</td><td>United States</td></tr>
+<tr><td><strong>Apple Push Notification service / Google Firebase Cloud Messaging</strong></td><td>Deliver notifications to your phone</td><td>Push token, notification title and text</td><td>United States</td></tr>
+<tr><td><strong>Discord</strong></td><td>Alerts our moderators to new reports in a private channel</td><td>Report reference number, reason, type, and time only</td><td>United States</td></tr>
+<tr><td><strong>Cloudflare</strong> (Email Routing)</td><td>Forwards email sent to safety@[domain] to our inbox</td><td>Emails you send us (your address, message, attachments)</td><td>United States (global network)</td></tr>
+<tr><td><strong>Google</strong> (Gmail)</td><td>The inbox where we read and answer your emails</td><td>Emails you send us and our replies</td><td>United States</td></tr>
+</tbody></table></div>
+<p>We may also disclose data when required by law, a court order, or a lawful request from authorities, or when needed to protect someone's life or safety.</p>
+<h2>6. Transfers outside the Philippines</h2>
+<p>Several providers above store or process data outside the Philippines. In particular: your <strong>phone number and sign-in code go to Twilio in the United States</strong> every time you sign in by SMS; push notification details go to Expo, Apple, and Google; moderator alerts go to Discord; and emails you send us pass through Cloudflare and are stored in Gmail. Supabase hosts the rest [region to confirm]. We stay responsible for your data wherever it is processed (RA 10173, Sec. 21), choose providers with strong security, and bind them by contract to protect it. [Counsel to confirm contract terms with each provider, e.g. Supabase's Data Processing Addendum.]</p>
+<h2>7. How long we keep data</h2>
+<div class="table-wrap"><table><thead><tr><th>Data</th><th>How long</th></tr></thead><tbody>
+<tr><td>Account, profile, pets, photos</td><td>Until you delete them or your account</td></tr>
+<tr><td>Saved location</td><td>Until you stop sharing (which deletes it) or delete your account. After <strong>30 days</strong> without an update it's no longer used for Discover. After <strong>180 days</strong> without an update it's <strong>deleted automatically</strong></td></tr>
+<tr><td>Likes</td><td>Until either pet or account is deleted</td></tr>
+<tr><td>Passes</td><td>Hide a pet for <strong>30 days</strong>; the record stays until either pet or account is deleted</td></tr>
+<tr><td>Active matches and their messages</td><td>Until either owner deletes the pet involved or their account</td></tr>
+<tr><td>Messages in an ended conversation (after an unmatch or a block)</td><td>Hidden from both owners immediately. <strong>Deleted 180 days after the match ended.</strong> We keep them longer only while a report between the two of you (by either of you, about anything), or a report about that match or its messages, is still open or was resolved less than 1 year ago; they're deleted once that's no longer the case</td></tr>
+<tr><td>Record of an ended match (which two pets matched, when, and that it ended; no messages)</td><td>Until either pet or account is deleted, so the same pets can't match again</td></tr>
+<tr><td>Read positions</td><td>Deleted with the messages of an ended conversation (see above), when the match is deleted, or when you delete your account</td></tr>
+<tr><td>Push tokens</td><td>Until you sign out on that phone, the phone stops accepting notifications, the phone signs in to another account, you have more than 10 phones registered (the oldest is removed), or you delete your account</td></tr>
+<tr><td>Blocks</td><td>Until you unblock, or either account is deleted</td></tr>
+<tr><td>Reports</td><td>Open reports until we resolve them. Resolved reports are <strong>automatically deleted 1 year after resolution</strong>, including after either account is deleted</td></tr>
+<tr><td>Consent record</td><td>Updated each time you accept a new version; deleted with your account [owner decision pending: keep a consent history]</td></tr>
+<tr><td>Emails you send us</td><td>[Period to set, e.g. 1 year after the matter is closed]</td></tr>
+<tr><td>Backups kept by our hosting provider</td><td>[Up to N days, depending on our Supabase plan — to confirm]. Deleted data disappears from backups when they expire</td></tr>
+<tr><td>Sign-in and server logs kept by our hosting provider</td><td>[To confirm with Supabase]</td></tr>
+</tbody></table></div>
+<h3>What happens when you delete your account</h3>
+<p>Go to <strong>Settings → Delete account</strong> and type DELETE. Then, immediately and permanently:</p>
+<p>1. All your photos are deleted from storage.</p>
+<p>2. Your sign-in account (phone number or Apple ID) is deleted and your sign-in sessions end.</p>
+<p>3. Deleting your account automatically deletes your profile, consent record, notification settings, pets, saved location, push tokens, your pets' likes and passes, other pets' likes and passes on your pets, blocks you made and blocks against you, and every match involving your pets.</p>
+<p>4. Deleting a match deletes <strong>the whole conversation, including the other owner's messages</strong>, and their read position. The other owner will no longer see that match.</p>
+<p>What stays:</p>
+<ul>
+<li><strong>Reports</strong> you made, and reports about you, are kept until 1 year after they're resolved. Your account is unlinked from them, but the copy of the reported content stays (for example your display name and the reported messages), so we can still act on safety issues and recognise repeat abusers who come back with a new account.</li>
+<li>Copies in our hosting provider's <strong>backups</strong> until those backups expire [period to confirm].</li>
+</ul>
+<p>If you have problems deleting your account in the app, email kapares.org@gmail.com.</p>
+<h2>8. Your rights</h2>
+<p>Under the Data Privacy Act you have the right to:</p>
+<ul>
+<li><strong>Be informed</strong> about how your data is processed (this notice).</li>
+<li><strong>Access</strong> the personal data we hold about you.</li>
+<li><strong>Correct</strong> inaccurate data. You can edit your profile and pets in the app at any time.</li>
+<li><strong>Object</strong> to processing, and <strong>withdraw consent</strong> at any time (for example, stop sharing your location or turn off notifications). Withdrawing consent doesn't affect processing already done.</li>
+<li><strong>Erasure or blocking</strong>: delete your location, pets, photos, or whole account in the app, or ask us to delete data that is processed unlawfully or is no longer needed.</li>
+<li><strong>Data portability</strong>: get a copy of your data in a commonly used electronic format.</li>
+<li><strong>Damages</strong> if you're harmed by inaccurate, incomplete, outdated, false, unlawfully obtained, or unauthorised use of your data.</li>
+<li><strong>File a complaint</strong> with the National Privacy Commission.</li>
+</ul>
+<p>Your lawful heirs and assigns may exercise these rights on your behalf if you die or become incapacitated.</p>
+<p><strong>How to exercise them</strong></p>
+<ul>
+<li><strong>In the app:</strong> edit your profile and pets; hide a pet from Discover; Settings → Location (stop sharing and delete your location); Settings → Notifications; Settings → Blocked owners; Settings → Delete account.</li>
+<li><strong>By email:</strong> write to our DPO at kapares.org@gmail.com from the phone number or Apple account linked to your Kapares account, or tell us how to verify you. There's no in-app export yet; we'll send access and portability requests by email. We aim to reply within [N working days — counsel to confirm the target].</li>
+</ul>
+<h2>9. How we protect your data</h2>
+<ul>
+<li><strong>Access rules on every table.</strong> The database checks, for every request, who is asking and what they may see (row-level security). Other owners can't read your account, location, likes, or blocks.</li>
+<li><strong>Your exact location is never stored</strong>, only a point rounded to about 1 km, and nobody can read even that point through the app; only a rounded distance is ever shown.</li>
+<li><strong>Private photo storage.</strong> Photos are reachable only through links that expire after 1 hour, and only while you show the pet (or to owners matched with it). Location data is removed from photos on your phone before upload.</li>
+<li><strong>Server-side checks.</strong> Matches, messages, blocks, and reports can only be created by checked server functions, with rate limits against spam and report abuse.</li>
+<li><strong>Encryption in transit and at rest</strong> by our hosting provider. Admin keys never ship inside the app.</li>
+<li><strong>Limited staff access.</strong> Only authorised moderators can see reports, and only through the hosting provider's admin console.</li>
+<li>If a personal data breach happens that is likely to harm you, we'll notify the NPC and affected users as the law requires.</li>
+</ul>
+<h2>10. Age limit</h2>
+<p>Kapares is for adults only. You must confirm that you are <strong>at least 18</strong> before you sign up. We don't knowingly collect data from anyone under 18. If you think someone under 18 is using Kapares, report them in the app ("Owner may be under 18") or email safety@[domain], and we will delete the account.</p>
+<h2>11. Changes to this notice</h2>
+<p>Each version has a date (shown at the top). When we make changes, we'll publish the new version here, and the app will ask you to review and agree to it before you continue (the app compares the version you accepted with the current one). If you don't agree, you can delete your account.</p>
+<h2>12. Contact us and complaints</h2>
+<ul>
+<li><strong>Privacy questions and requests:</strong> Cyron Digneneng (DPO), kapares.org@gmail.com, Arayat, Pampanga</li>
+<li><strong>Safety concerns:</strong> safety@[domain]. If someone is in immediate danger, call <strong>911</strong>.</li>
+</ul>
+<p>If you're not satisfied with our response, you can complain to the <strong>National Privacy Commission</strong>: <a href="https://privacy.gov.ph">privacy.gov.ph</a>, complaints@privacy.gov.ph [verify current contact details]. The NPC usually expects you to contact us first and give us a chance to respond.</p>
+</main>
+</body>
+</html>
