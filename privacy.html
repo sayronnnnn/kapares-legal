@@ -28,10 +28,9 @@
     margin: 0 0 1.5rem;
     padding: 12px 16px;
     border-radius: 8px;
-    border-left: 4px solid #B3361E;
-    background: #FCE3DC;
-    color: #4A1709;
-    font-weight: 600;
+    border-left: 4px solid #0D7A6B;
+    background: #E3F4F0;
+    color: #0B3D35;
   }
   code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; background: #EFE9E1; color: #1E2926; padding: 2px 5px; border-radius: 4px; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
@@ -44,9 +43,9 @@
 <body>
 <main>
 <nav><a href="privacy.html">Privacy Notice</a><a href="terms.html">Terms of Service</a></nav>
-<div class="draft"><strong>DRAFT — needs review by a Philippine lawyer/DPO before publication.</strong></div>
+<div class="draft"><strong>Closed beta version.</strong> We may update this notice before public launch. If anything important changes, the app will ask you to agree again.</div>
 <h1>Kapares Privacy Notice</h1>
-<p><strong>Version:</strong> [YYYY-MM-DD — must match the version shown in the app on the day this is published]</p>
+<p><strong>Version:</strong> 2026-12-20</p>
 <p><strong>Applies to:</strong> the Kapares mobile app (iOS and Android), including the closed beta.</p>
 <p>Kapares helps pet owners in the Philippines find nearby pets for playdates, match, and chat owner-to-owner. This notice explains, in plain language, what personal data we collect, why, who we share it with, how long we keep it, and what you can do about it. It follows the Data Privacy Act of 2012 (Republic Act No. 10173), its Implementing Rules and Regulations, and the issuances of the National Privacy Commission (NPC).</p>
 <hr>
@@ -74,7 +73,7 @@
 <div class="table-wrap"><table><thead><tr><th>Data</th><th>Why</th><th>Lawful basis</th></tr></thead><tbody>
 <tr><td>Mobile number (Philippine +63 numbers only), and the one-time code sent to it</td><td>To create your account and sign you in by SMS. The code is sent by our SMS provider, Twilio (see section 5)</td><td>Contract (providing the service you signed up for)</td></tr>
 <tr><td>If you use <strong>Sign in with Apple</strong> (iPhone only): an Apple user ID and the email Apple shares (this can be a private relay address). Apple may also share your name</td><td>To sign you in. If Apple shares your name, we only use it to pre-fill your display name, which you can change before saving</td><td>Contract</td></tr>
-<tr><td>Sign-in records kept by our hosting provider's authentication service (for example sign-in times and the IP address of the request) [to confirm what is kept and for how long]</td><td>To keep accounts secure and investigate abuse</td><td>Legitimate interest (security)</td></tr>
+<tr><td>Sign-in records kept by our hosting provider's authentication service (for example sign-in times and the IP address of the request)</td><td>To keep accounts secure and investigate abuse</td><td>Legitimate interest (security)</td></tr>
 </tbody></table></div>
 <p>We do not currently offer Google sign-in. If we add it, we will update this notice.</p>
 <h3>3.2 Your owner profile</h3>
@@ -143,9 +142,9 @@
 <h3>3.9 Data kept only on your phone</h3>
 <p>The app stores a few settings on your phone: your sign-in session, which pet you're swiping as, your Discover filters, whether you've seen the notification prompt, when you last viewed new matches, and your consent choice before you finish signing in. These stay on your phone; uninstalling the app removes them.</p>
 <h3>3.10 Beta testing</h3>
-<p>If you join the closed beta through Apple TestFlight or Google Play testing, Apple or Google shares with us the email address (and, for TestFlight, the name) you were invited with, so we can manage the beta. Apple and Google handle their own data under their own privacy policies. [Remove this section after public launch, or keep if testing continues.]</p>
+<p>If you join the closed beta through Apple TestFlight or Google Play testing, Apple or Google shares with us the email address (and, for TestFlight, the name) you were invited with, so we can manage the beta. Apple and Google handle their own data under their own privacy policies.</p>
 <h3>3.11 When you email us</h3>
-<p>If you write to our safety or privacy address, we receive your email address, your message, and anything you attach. We use it only to answer you and handle your request (legitimate interest, or legal obligation for privacy requests). Emails to kapares.org@gmail.com are forwarded by Cloudflare to the inbox we read, which is a Gmail account (see section 5). We keep them as long as needed to handle the matter [owner/counsel: set a period, e.g. 1 year after it's closed].</p>
+<p>If you write to our safety or privacy address, we receive your email address, your message, and anything you attach. We use it only to answer you and handle your request (legitimate interest, or legal obligation for privacy requests). These emails arrive in a Gmail account (see section 5). We keep them for 1 year after the matter is closed, then delete them.</p>
 <h3>3.12 What we don't collect</h3>
 <p>We don't collect your birth date, government IDs, payment details, contacts, microphone, or background location. We don't use advertising, analytics, or crash-reporting tools at this time. Kapares has no paid features and no ads today. If this changes, we'll update this notice first.</p>
 <h2>4. Who can see what</h2>
@@ -164,18 +163,17 @@
 <h2>5. Who we share data with</h2>
 <p>We don't sell personal data. We share it only with service providers that run Kapares for us (they process it on our instructions), or when the law requires.</p>
 <div class="table-wrap"><table><thead><tr><th>Provider</th><th>What they do</th><th>Data involved</th><th>Where</th></tr></thead><tbody>
-<tr><td><strong>Supabase</strong> (database, sign-in, file storage, realtime chat, server functions)</td><td>Hosts all Kapares data</td><td>Everything described in section 3</td><td>[Region to confirm, e.g. Singapore]; Supabase Inc. is in the United States</td></tr>
+<tr><td><strong>Supabase</strong> (database, sign-in, file storage, realtime chat, server functions)</td><td>Hosts all Kapares data</td><td>Everything described in section 3</td><td>Singapore; Supabase Inc. is in the United States</td></tr>
 <tr><td><strong>Twilio</strong> (Twilio Verify, through Supabase's sign-in service)</td><td>Sends your sign-in code by SMS and checks it</td><td>Your phone number and the code</td><td>United States</td></tr>
 <tr><td><strong>Apple</strong> (Sign in with Apple, iPhone only)</td><td>Signs you in</td><td>Apple user ID, email, name if you share it</td><td>United States</td></tr>
 <tr><td><strong>Expo</strong> (push notification service)</td><td>Passes notifications to Apple and Google</td><td>Push token, notification title and text (names only), match reference</td><td>United States</td></tr>
 <tr><td><strong>Apple Push Notification service / Google Firebase Cloud Messaging</strong></td><td>Deliver notifications to your phone</td><td>Push token, notification title and text</td><td>United States</td></tr>
 <tr><td><strong>Discord</strong></td><td>Alerts our moderators to new reports in a private channel</td><td>Report reference number, reason, type, and time only</td><td>United States</td></tr>
-<tr><td><strong>Cloudflare</strong> (Email Routing)</td><td>Forwards email sent to kapares.org@gmail.com to our inbox</td><td>Emails you send us (your address, message, attachments)</td><td>United States (global network)</td></tr>
 <tr><td><strong>Google</strong> (Gmail)</td><td>The inbox where we read and answer your emails</td><td>Emails you send us and our replies</td><td>United States</td></tr>
 </tbody></table></div>
 <p>We may also disclose data when required by law, a court order, or a lawful request from authorities, or when needed to protect someone's life or safety.</p>
 <h2>6. Transfers outside the Philippines</h2>
-<p>Several providers above store or process data outside the Philippines. In particular: your <strong>phone number and sign-in code go to Twilio in the United States</strong> every time you sign in by SMS; push notification details go to Expo, Apple, and Google; moderator alerts go to Discord; and emails you send us pass through Cloudflare and are stored in Gmail. Supabase hosts the rest [region to confirm]. We stay responsible for your data wherever it is processed (RA 10173, Sec. 21), choose providers with strong security, and bind them by contract to protect it. [Counsel to confirm contract terms with each provider, e.g. Supabase's Data Processing Addendum.]</p>
+<p>Several providers above store or process data outside the Philippines. In particular: your <strong>phone number and sign-in code go to Twilio in the United States</strong> every time you sign in by SMS; push notification details go to Expo, Apple, and Google; moderator alerts go to Discord; and emails you send us are stored in Gmail. Supabase hosts the rest in Singapore. We stay responsible for your data wherever it is processed (RA 10173, Sec. 21), choose providers with strong security, and rely on their data protection terms to protect it.</p>
 <h2>7. How long we keep data</h2>
 <div class="table-wrap"><table><thead><tr><th>Data</th><th>How long</th></tr></thead><tbody>
 <tr><td>Account, profile, pets, photos</td><td>Until you delete them or your account</td></tr>
@@ -189,10 +187,10 @@
 <tr><td>Push tokens</td><td>Until you sign out on that phone, the phone stops accepting notifications, the phone signs in to another account, you have more than 10 phones registered (the oldest is removed), or you delete your account</td></tr>
 <tr><td>Blocks</td><td>Until you unblock, or either account is deleted</td></tr>
 <tr><td>Reports</td><td>Open reports until we resolve them. Resolved reports are <strong>automatically deleted 1 year after resolution</strong>, including after either account is deleted</td></tr>
-<tr><td>Consent record</td><td>Updated each time you accept a new version; deleted with your account [owner decision pending: keep a consent history]</td></tr>
-<tr><td>Emails you send us</td><td>[Period to set, e.g. 1 year after the matter is closed]</td></tr>
-<tr><td>Backups kept by our hosting provider</td><td>[Up to N days, depending on our Supabase plan — to confirm]. Deleted data disappears from backups when they expire</td></tr>
-<tr><td>Sign-in and server logs kept by our hosting provider</td><td>[To confirm with Supabase]</td></tr>
+<tr><td>Consent record</td><td>Updated each time you accept a new version; deleted with your account</td></tr>
+<tr><td>Emails you send us</td><td>1 year after the matter is closed</td></tr>
+<tr><td>Backups kept by our hosting provider</td><td>Our current hosting plan keeps no automatic backups. If we move to a plan that does, backups are kept for up to 7 days, and deleted data disappears from them when they expire</td></tr>
+<tr><td>Sign-in and server logs kept by our hosting provider</td><td>Kept by our hosting provider under its standard log retention, for security and troubleshooting</td></tr>
 </tbody></table></div>
 <h3>What happens when you delete your account</h3>
 <p>Go to <strong>Settings → Delete account</strong> and type DELETE. Then, immediately and permanently:</p>
@@ -203,7 +201,7 @@
 <p>What stays:</p>
 <ul>
 <li><strong>Reports</strong> you made, and reports about you, are kept until 1 year after they're resolved. Your account is unlinked from them, but the copy of the reported content stays (for example your display name and the reported messages), so we can still act on safety issues and recognise repeat abusers who come back with a new account.</li>
-<li>Copies in our hosting provider's <strong>backups</strong> until those backups expire [period to confirm].</li>
+<li>Copies in our hosting provider's <strong>backups</strong>, if any, until those backups expire (up to 7 days; see the table above).</li>
 </ul>
 <p>If you have problems deleting your account in the app, email kapares.org@gmail.com.</p>
 <h2>8. Your rights</h2>
@@ -222,7 +220,7 @@
 <p><strong>How to exercise them</strong></p>
 <ul>
 <li><strong>In the app:</strong> edit your profile and pets; hide a pet from Discover; Settings → Location (stop sharing and delete your location); Settings → Notifications; Settings → Blocked owners; Settings → Delete account.</li>
-<li><strong>By email:</strong> write to our DPO at kapares.org@gmail.com from the phone number or Apple account linked to your Kapares account, or tell us how to verify you. There's no in-app export yet; we'll send access and portability requests by email. We aim to reply within [N working days — counsel to confirm the target].</li>
+<li><strong>By email:</strong> write to our DPO at kapares.org@gmail.com from the phone number or Apple account linked to your Kapares account, or tell us how to verify you. There's no in-app export yet; we'll send access and portability requests by email. We aim to reply within 5 working days.</li>
 </ul>
 <h2>9. How we protect your data</h2>
 <ul>
@@ -243,7 +241,7 @@
 <li><strong>Privacy questions and requests:</strong> Cyron Digneneng (DPO), kapares.org@gmail.com, Arayat, Pampanga</li>
 <li><strong>Safety concerns:</strong> kapares.org@gmail.com. If someone is in immediate danger, call <strong>911</strong>.</li>
 </ul>
-<p>If you're not satisfied with our response, you can complain to the <strong>National Privacy Commission</strong>: <a href="https://privacy.gov.ph">privacy.gov.ph</a>, complaints@privacy.gov.ph [verify current contact details]. The NPC usually expects you to contact us first and give us a chance to respond.</p>
+<p>If you're not satisfied with our response, you can complain to the <strong>National Privacy Commission</strong> through its website, <a href="https://privacy.gov.ph">privacy.gov.ph</a>. The NPC usually expects you to contact us first and give us a chance to respond.</p>
 </main>
 </body>
 </html>
