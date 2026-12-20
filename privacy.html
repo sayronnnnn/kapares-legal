@@ -6,19 +6,11 @@
 <title>Privacy Notice — Kapares</title>
 <style>
   :root { color-scheme: light dark; }
-  body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6;
-    background: #FFF9F3;
-    color: #1E2926;
-  }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; background: #FFF9F3; color: #1E2926; }
   @media (prefers-color-scheme: dark) {
     body { background: #101715; color: #EEF3F1; }
     a { color: #5CD6C2; }
-    blockquote { background: #182320; border-color: #5CD6C2; }
-    blockquote.draft { background: #2D1A16; border-color: #F47B5E; }
-    code { background: #182320; }
+    code { background: #182320; color: #EEF3F1; }
     th, td { border-color: #2A3A36; }
     th { background: #182320; }
     hr { border-color: #2A3A36; }
@@ -32,24 +24,16 @@
   h3 { font-size: 1.1rem; margin-top: 1.4rem; }
   ul { padding-left: 1.3rem; }
   li { margin: 0.35rem 0; }
-  blockquote {
-    margin: 1rem 0;
+  .draft {
+    margin: 0 0 1.5rem;
     padding: 12px 16px;
-    border-left: 4px solid #0D7A6B;
-    background: #F2F7F5;
     border-radius: 8px;
+    border-left: 4px solid #B3361E;
+    background: #FCE3DC;
+    color: #4A1709;
+    font-weight: 600;
   }
-  blockquote.draft {
-    border-left-color: #D95338;
-    background: #FCECE8;
-  }
-  code {
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.9em;
-    background: #EFE9E1;
-    padding: 2px 5px;
-    border-radius: 4px;
-  }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; background: #EFE9E1; color: #1E2926; padding: 2px 5px; border-radius: 4px; }
   .table-wrap { overflow-x: auto; margin: 1rem 0; }
   table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
   th, td { border: 1px solid #DCD4C8; padding: 8px 10px; text-align: left; vertical-align: top; }
@@ -60,10 +44,9 @@
 <body>
 <main>
 <nav><a href="privacy.html">Privacy Notice</a><a href="terms.html">Terms of Service</a></nav>
-<blockquote class="draft"><strong>DRAFT — needs review by a Philippine lawyer/DPO before publication.</strong></blockquote>
-<blockquote>Written by the architect from what the app actually does on <code>main</code> (6639a40), including the owner decisions of 2026-12-20 (<code>docs/decisions.md</code>). Text in <code>[brackets]</code> is a placeholder or something to confirm. Notes for the owner are in blockquotes starting with "Owner note" and must be removed before publishing.</blockquote>
+<div class="draft"><strong>DRAFT — needs review by a Philippine lawyer/DPO before publication.</strong></div>
 <h1>Kapares Privacy Notice</h1>
-<p><strong>Version:</strong> [YYYY-MM-DD — must equal <code>CURRENT_CONSENT_VERSION</code> in the app on the day this is published]</p>
+<p><strong>Version:</strong> [YYYY-MM-DD — must equal the version shown in the app in the app on the day this is published]</p>
 <p><strong>Applies to:</strong> the Kapares mobile app (iOS and Android), including the closed beta.</p>
 <p>Kapares helps pet owners in the Philippines find nearby pets for playdates, match, and chat owner-to-owner. This notice explains, in plain language, what personal data we collect, why, who we share it with, how long we keep it, and what you can do about it. It follows the Data Privacy Act of 2012 (Republic Act No. 10173), its Implementing Rules and Regulations, and the issuances of the National Privacy Commission (NPC).</p>
 <hr>
@@ -75,7 +58,6 @@
 <li><strong>Data Protection Officer (DPO):</strong> Cyron Digneneng (the same person) — kapares.org@gmail.com</li>
 <li><strong>Safety inbox:</strong> safety@[domain]</li>
 </ul>
-<blockquote>Owner note: decided 2026-12-20. You are the controller and DPO for the closed beta. Name, address and contact email are filled in (2026-12-20). Before public launch, revisit registering a business, a formal DPO appointment, and NPC registration with counsel. The app's safety contact is kapares.org@gmail.com; a domain address can replace it later.</blockquote>
 <h2>2. The short version</h2>
 <ul>
 <li>You must be <strong>18 or older</strong> to use Kapares.</li>
